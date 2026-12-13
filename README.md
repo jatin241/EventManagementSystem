@@ -1,12 +1,14 @@
 # Event Ticket Booking System
 
 > [!NOTE]
-> LIVE LINK : https://event-management-system-green-mu.vercel.app/
+
 > ### Quick Note for Recruiters & Reviewers
 > - **Admin View Credentials:** To explore the **Admin Dashboard** (create, edit, delete events, and add seats) after setup, sign in with 
 
 **Email/Username:** `Jatin@gmail.com` 
 and **Password:** `123456` (also listed in the [Admin Login Details](#admin-login-details-admin-view-access) section below).
+
+LIVE LINK : https://event-management-system-green-mu.vercel.app/
 
 > - **Important Setup Requirement:** Before running the project, make sure to **rename `.env.example` to `.env`** — otherwise the application will not run.
 
