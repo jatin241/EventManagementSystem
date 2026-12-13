@@ -7,8 +7,35 @@ const bookingRoutes = require('./routes/bookingRoutes');
 
 const app = express();
 
-app.use(cors());
+const allowedOrigins = (process.env.CORS_ORIGIN || '')
+  .split(',')
+  .map((origin) => origin.trim().replace(/\/+$/, ''))
+  .filter(Boolean);
+
+app.use(
+  cors(
+    allowedOrigins.length > 0
+      ? {
+          origin(origin, callback) {
+            // Allow non-browser tools (curl/Postman/healthchecks) or listed origins
+            if (!origin || allowedOrigins.includes(origin.replace(/\/+$/, ''))) {
+              return callback(null, true);
+            }
+            return callback(new Error('Not allowed by CORS'));
+          },
+        }
+      : undefined
+  )
+);
 app.use(express.json());
+
+app.get('/', (req, res) => {
+  return res.status(200).json({
+    status: 'ok',
+    message: 'Event Ticket Booking API is running',
+    health: '/api/health',
+  });
+});
 
 // Health endpoint verifies Express is up and reports live MongoDB connection status
 app.get('/api/health', (req, res) => {

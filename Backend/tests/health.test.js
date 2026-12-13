@@ -21,4 +21,12 @@ describe('Health Check & Database Connection', () => {
       database: 'connected',
     });
   });
+
+  it('should return 200 on root endpoint for cloud deployment checks', async () => {
+    const res = await request(app).get('/');
+
+    expect(res.statusCode).toBe(200);
+    expect(res.body.status).toBe('ok');
+    expect(res.body.health).toBe('/api/health');
+  });
 });
