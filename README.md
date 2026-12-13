@@ -1,0 +1,14 @@
+1. PROJECT DESCRIPTION
+    
+
+
+2. SET UP
+
+
+
+3. SCREENSHOTS
+
+
+
+
+4. My AI Usage
