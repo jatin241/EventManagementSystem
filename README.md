@@ -1,6 +1,7 @@
 # Event Ticket Booking System
 
 > [!NOTE]
+> LIVE LINK : https://event-management-system-green-mu.vercel.app/
 > ### Quick Note for Recruiters & Reviewers
 > - **Admin View Credentials:** To explore the **Admin Dashboard** (create, edit, delete events, and add seats) after setup, sign in with 
 
